@@ -1,3 +1,9 @@
 spring:
   application:
     name: aad
+
+database:
+  url: jdbc:postgresql://localhost:5432/mi_base
+  username: admin
+  password: admin123
+  driver-class-name: org.postgresql.Driver
