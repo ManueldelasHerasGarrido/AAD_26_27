@@ -1,6 +1,6 @@
 CREATE TABLE IF NOT EXISTS tienda (
                                       id_tienda SERIAL PRIMARY KEY,
-                                      codigo VARCHAR(20) UNIQUE NOT NULL,
+                                      codigo VARCHAR(30) UNIQUE NOT NULL,
     nombre VARCHAR(100) NOT NULL,
     pais VARCHAR(50) NOT NULL,
     region VARCHAR(50) NOT NULL
